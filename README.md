@@ -1,17 +1,6 @@
-[![Netlify Status](https://api.netlify.com/api/v1/badges/60f1b0f9-1a61-48b9-81f9-1e107b31a537/deploy-status)](https://app.netlify.com/sites/aganvee/deploys)
+# aganvee.in (2020 site)
 
-Contents of https://aganvee.in deployed on Netlify
+A frozen build of the 2020 Gatsby site, served by Cloudflare Workers static assets at https://2020.aganvee.in.
+The files are in `site/`. The Gatsby source is in the Git history (before this change).
 
-## Develop locally
-
-```
-gatsby develop
-gatsby build
-```
-
-## Theme & icons contributions: 🙌
-
-- https://cara.lekoarts.de
-- Free icons & Icons Finder
-
--- Varun
+Deploy: `npx wrangler deploy`.
