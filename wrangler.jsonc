@@ -3,5 +3,6 @@
   "compatibility_date": "2026-12-28",
   "observability": { "enabled": true },
   "assets": { "directory": "site", "not_found_handling": "404-page" },
-  "workers_dev": true
+  "workers_dev": true,
+  "routes": [{ "pattern": "2020.aganvee.in", "custom_domain": true }]
 }
